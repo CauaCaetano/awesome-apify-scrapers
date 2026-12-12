@@ -1,0 +1,262 @@
+[
+  {
+    "url": "https://banhi.mx/",
+    "isTiendanube": true,
+    "platform": "Tiendanube",
+    "storeName": "Banhi | Tablas de Paddle, SUP Yoga y Kayaks en México",
+    "description": "Tienda especialista en paddle boards, SUP yoga, kayaks y accesorios Aqua Marina. Envío gratis a todo México.",
+    "country": "MX",
+    "countrySource": "LS.country",
+    "currency": "MXN",
+    "language": "es_MX",
+    "platformAddress": "banhi2.mitiendanube.com",
+    "customDomain": "banhi.mx",
+    "emails": [
+      "contacto@banhi.mx"
+    ],
+    "phones": [
+      "+525543735206"
+    ],
+    "whatsapp": [
+      "https://wa.me/525543735206"
+    ],
+    "instagram": "https://instagram.com/banhimx",
+    "facebook": "https://www.facebook.com/BanhiMx",
+    "tiktok": "https://www.tiktok.com/@banhimx",
+    "otherSocials": {
+      "youtube": "https://www.youtube.com/@BanhiMx"
+    },
+    "tools": [
+      "Meta Pixel",
+      "Google Analytics / Tag",
+      "Google Tag Manager",
+      "Google Ads",
+      "WhatsApp button"
+    ],
+    "toolsByCategory": {
+      "ads": [
+        "Meta Pixel",
+        "Google Ads"
+      ],
+      "analytics": [
+        "Google Analytics / Tag",
+        "Google Tag Manager"
+      ],
+      "support": [
+        "WhatsApp button"
+      ]
+    },
+    "metaPixelId": "4202758856412771",
+    "gtmId": "GTM-T2R7826M",
+    "ga4Id": "G-KJ6REQ74FD",
+    "googleAdsId": "AW-16905467136",
+    "productCount": 36,
+    "productCountSource": "sitemap.xml",
+    "gaps": [
+      "Email marketing tool not found",
+      "Reviews app not found"
+    ],
+    "fingerprints": [
+      "LS.store",
+      "LS.cart",
+      "cdn d26lpennugtm8s.cloudfront.net",
+      "cdn mitiendanube.com",
+      "store address"
+    ],
+    "checkedAt": "2026-12-12T13:59:29.696Z"
+  },
+  {
+    "url": "https://biaaloi.com.br/",
+    "isTiendanube": true,
+    "platform": "Nuvemshop",
+    "storeName": "Bia Aloi",
+    "description": "Bia Aloi",
+    "country": "BR",
+    "countrySource": "LS.country",
+    "currency": "BRL",
+    "language": "pt_BR",
+    "platformAddress": "biaaloi.lojavirtualnuvem.com.br",
+    "customDomain": "biaaloi.com.br",
+    "emails": [
+      "contato@biaaloi.com.br"
+    ],
+    "phones": [
+      "11926196676"
+    ],
+    "whatsapp": [
+      "https://wa.me/5511925691300"
+    ],
+    "instagram": "https://instagram.com/biaaloi_",
+    "facebook": "https://www.facebook.com/biaaloiacessorios",
+    "tiktok": "https://www.tiktok.com/@biaaloiacessorios",
+    "otherSocials": {},
+    "tools": [
+      "Meta Pixel",
+      "Google Analytics / Tag",
+      "Google Tag Manager",
+      "TikTok Pixel",
+      "WhatsApp button"
+    ],
+    "toolsByCategory": {
+      "ads": [
+        "Meta Pixel",
+        "TikTok Pixel"
+      ],
+      "analytics": [
+        "Google Analytics / Tag",
+        "Google Tag Manager"
+      ],
+      "support": [
+        "WhatsApp button"
+      ]
+    },
+    "metaPixelId": "1775009502760574",
+    "gtmId": "GTM-W23F9Z6",
+    "ga4Id": "G-Y3NS9PHVFY",
+    "googleAdsId": null,
+    "productCount": 372,
+    "productCountSource": "sitemap.xml",
+    "gaps": [
+      "Email marketing tool not found",
+      "Reviews app not found"
+    ],
+    "fingerprints": [
+      "LS.store",
+      "LS.cart",
+      "cdn d26lpennugtm8s.cloudfront.net",
+      "cdn mitiendanube.com",
+      "store address"
+    ],
+    "checkedAt": "2026-12-12T13:59:29.762Z"
+  },
+  {
+    "url": "https://saraimodafeminina.com.br/",
+    "isTiendanube": false,
+    "error": "fetch failed",
+    "checkedAt": "2026-12-12T13:59:29.772Z"
+  },
+  {
+    "url": "https://insaniamoda.com.br/",
+    "isTiendanube": true,
+    "platform": "Nuvemshop",
+    "storeName": "Insânia",
+    "description": "Procurando por um Longo dos Sonhos? Somos uma confecção mineira e atemporal, com estampas e vestido únicos. Compre pelo site com frete grátis para todo o Brasil",
+    "country": "BR",
+    "countrySource": "LS.country",
+    "currency": "BRL",
+    "language": "pt_BR",
+    "platformAddress": "insania2.lojavirtualnuvem.com.br",
+    "customDomain": "insaniamoda.com.br",
+    "emails": [
+      "insaniamodas@outlook.com"
+    ],
+    "phones": [],
+    "whatsapp": [
+      "https://wa.me/5531973596539"
+    ],
+    "instagram": "https://instagram.com/insaniamoda",
+    "facebook": "https://www.facebook.com/espacoinsania",
+    "tiktok": null,
+    "otherSocials": {},
+    "tools": [
+      "Meta Pixel",
+      "Google Analytics / Tag",
+      "Google Tag Manager",
+      "WhatsApp button",
+      "Microsoft Clarity"
+    ],
+    "toolsByCategory": {
+      "ads": [
+        "Meta Pixel"
+      ],
+      "analytics": [
+        "Google Analytics / Tag",
+        "Google Tag Manager",
+        "Microsoft Clarity"
+      ],
+      "support": [
+        "WhatsApp button"
+      ]
+    },
+    "metaPixelId": "593466958127757",
+    "gtmId": "GTM-NR4TT4X",
+    "ga4Id": "G-VS1QBQ25F1",
+    "googleAdsId": null,
+    "productCount": 148,
+    "productCountSource": "sitemap.xml",
+    "gaps": [
+      "Email marketing tool not found",
+      "Reviews app not found"
+    ],
+    "fingerprints": [
+      "LS.store",
+      "LS.cart",
+      "cdn d26lpennugtm8s.cloudfront.net",
+      "cdn mitiendanube.com",
+      "store address"
+    ],
+    "checkedAt": "2026-12-12T13:59:30.009Z"
+  },
+  {
+    "url": "https://jjmodas.com.br/",
+    "isTiendanube": true,
+    "platform": "Nuvemshop",
+    "storeName": "JJ Modas",
+    "description": "Somos uma loja de roupas femininas, com muita qualidade e elegância, sempre trazendo novidades para proporcionar uma experiência única para nossas clientes.",
+    "country": "BR",
+    "countrySource": "LS.country",
+    "currency": "BRL",
+    "language": "pt_BR",
+    "platformAddress": "jjmodas35.lojavirtualnuvem.com.br",
+    "customDomain": "jjmodas.com.br",
+    "emails": [
+      "contato@jjmodas.com.br"
+    ],
+    "phones": [
+      "11992153880"
+    ],
+    "whatsapp": [
+      "https://wa.me/5511992153880"
+    ],
+    "instagram": "https://instagram.com/jjmodas",
+    "facebook": null,
+    "tiktok": "https://www.tiktok.com/@jjmodassp",
+    "otherSocials": {},
+    "tools": [
+      "Google Analytics / Tag",
+      "Google Tag Manager",
+      "Google Ads",
+      "WhatsApp button"
+    ],
+    "toolsByCategory": {
+      "analytics": [
+        "Google Analytics / Tag",
+        "Google Tag Manager"
+      ],
+      "ads": [
+        "Google Ads"
+      ],
+      "support": [
+        "WhatsApp button"
+      ]
+    },
+    "metaPixelId": null,
+    "gtmId": "GTM-TH8VDBB",
+    "ga4Id": null,
+    "googleAdsId": "AW-10791456150",
+    "productCount": 494,
+    "productCountSource": "sitemap.xml",
+    "gaps": [
+      "Email marketing tool not found",
+      "Reviews app not found"
+    ],
+    "fingerprints": [
+      "LS.store",
+      "LS.cart",
+      "cdn d26lpennugtm8s.cloudfront.net",
+      "cdn mitiendanube.com",
+      "store address"
+    ],
+    "checkedAt": "2026-12-12T13:59:30.108Z"
+  }
+]

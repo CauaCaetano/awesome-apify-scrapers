@@ -1,0 +1,183 @@
+[
+  {
+    "adId": "1667471314",
+    "adUrl": "https://www.linkedin.com/ad-library/detail/1667471314",
+    "advertiserName": "HubSpot",
+    "creativeType": "SPONSORED_VIDEO",
+    "format": "Video",
+    "text": "Take back your keyboard. HubSpot notetaker logs conversations in your CRM and keeps next steps clear, so deals keep moving.",
+    "headline": "Notes that write themselves.",
+    "imageUrls": [
+      "https://media.licdn.com/dms/image/v2/D4E10AQEFQ6diHoyk3A/videocover-high/B4EaJcYi3LJQBI-/0/1796846270115?e=2147483647&v=beta&t=5GWrYohj0gYF6QxRS9eLEd1cX557RW4FnKciR2q5vPk"
+    ],
+    "searchedFor": "HubSpot",
+    "searchType": "advertiser",
+    "advertiserUrl": "https://www.linkedin.com/company/68529",
+    "paidBy": "HubSpot, Inc.",
+    "targeting": {},
+    "targetingUsed": {},
+    "scrapedAt": "2026-12-12T13:13:17.379Z"
+  },
+  {
+    "adId": "1663867204",
+    "adUrl": "https://www.linkedin.com/ad-library/detail/1663867204",
+    "advertiserName": "HubSpot",
+    "creativeType": "SPONSORED_STATUS_UPDATE",
+    "format": "Single image or text",
+    "text": "Find out which channels to prioritize, which new channels are growing, and how to set your marketing team up for success.",
+    "headline": "Get the Marketing Channel ROI Report",
+    "imageUrls": [
+      "https://media.licdn.com/dms/image/v2/D4E10AQEXROCxKgMMNg/image-shrink_1280/B4EaJSc60UHUAY-/0/1796679642856/HS_MarketingStudio_OfferPromo_DRAds_MarketingChannelROIReport_1080x1080_1png?e=2147483647&v=beta&t=uh6cYneRiRxaurybsJWvyyNOIOYc8a3hdSGh8i3ns0I"
+    ],
+    "searchedFor": "HubSpot",
+    "searchType": "advertiser",
+    "advertiserUrl": "https://www.linkedin.com/company/68529",
+    "paidBy": "HubSpot, Inc.",
+    "targeting": {},
+    "targetingUsed": {},
+    "scrapedAt": "2026-12-12T13:13:18.218Z"
+  },
+  {
+    "adId": "1664020064",
+    "adUrl": "https://www.linkedin.com/ad-library/detail/1664020064",
+    "advertiserName": "HubSpot",
+    "creativeType": "SPONSORED_STATUS_UPDATE",
+    "format": "Single image or text",
+    "text": "What sets high-ROI teams apart from the competition?\nIt all comes down to targeting — and winning — on the right marketing channels.",
+    "headline": "Learn more with the Marketing Channel ROI Report",
+    "imageUrls": [
+      "https://media.licdn.com/dms/image/v2/D4E10AQEB3FbCboFByg/image-shrink_1280/B4EaJSdP50HoAY-/0/1796679729240/HS_MarketingStudio_OfferPromo_DRAds_MarketingChannelROIReport_1080x1080_2png?e=2147483647&v=beta&t=srETFGSpl0ER9p9EDS0H79wdV3m_HozMDYvYIp1zDek"
+    ],
+    "searchedFor": "HubSpot",
+    "searchType": "advertiser",
+    "advertiserUrl": "https://www.linkedin.com/company/68529",
+    "paidBy": "HubSpot, Inc.",
+    "targeting": {},
+    "targetingUsed": {},
+    "scrapedAt": "2026-12-12T13:13:18.879Z"
+  },
+  {
+    "adId": "1667338124",
+    "adUrl": "https://www.linkedin.com/ad-library/detail/1667338124",
+    "advertiserName": "HubSpot",
+    "creativeType": "SPONSORED_VIDEO",
+    "format": "Video",
+    "text": "Fini la saisie manuelle. L'outil de prise de notes de HubSpot alimente le CRM et fait avancer les transactions.",
+    "headline": "Des notes automatiques",
+    "imageUrls": [
+      "https://media.licdn.com/dms/image/v2/D4E10AQHqO6DzCNhDxg/videocover-high/B4EaJcR1DqJQBM-/0/1796844509136?e=2147483647&v=beta&t=lkF5Sb4hz46xF4E3-YPKIsTboBjfXrJ-3YmXSWCqRMs"
+    ],
+    "searchedFor": "HubSpot",
+    "searchType": "advertiser",
+    "advertiserUrl": "https://www.linkedin.com/company/68529",
+    "paidBy": "HubSpot, Inc.",
+    "startedAt": "2026-12-09",
+    "endedAt": "2026-12-12",
+    "totalImpressions": "30k-50k",
+    "impressionsByCountry": {
+      "France": "100%",
+      "United States": "< 1%",
+      "Brazil": "< 1%"
+    },
+    "targeting": {
+      "Language": {
+        "included": [
+          "English"
+        ]
+      },
+      "Location": {
+        "included": [
+          "France"
+        ]
+      }
+    },
+    "targetingUsed": {
+      "Audience": {
+        "targeted": true,
+        "excluded": false
+      },
+      "Demographic": {
+        "targeted": false,
+        "excluded": false
+      },
+      "Company": {
+        "targeted": true,
+        "excluded": true
+      },
+      "Education": {
+        "targeted": false,
+        "excluded": false
+      },
+      "Job": {
+        "targeted": true,
+        "excluded": true
+      },
+      "Member Interests and Traits": {
+        "targeted": false,
+        "excluded": false
+      }
+    },
+    "scrapedAt": "2026-12-12T13:13:19.698Z"
+  },
+  {
+    "adId": "1664164504",
+    "adUrl": "https://www.linkedin.com/ad-library/detail/1664164504",
+    "advertiserName": "HubSpot",
+    "creativeType": "SPONSORED_VIDEO",
+    "format": "Video",
+    "text": "Datensätze aktuell. Follow-ups erledigt. Das selbstaktualisierende CRM von HubSpot bringt Ihre Deals voran.",
+    "headline": "Ein CRM für Fortschritt.",
+    "imageUrls": [
+      "https://media.licdn.com/dms/image/v2/D4E10AQGU3Yn9WHWD4g/videocover-high/B4EaJXToShIkBI-/0/1796761095222?e=2147483647&v=beta&t=nA7iPD9XEIiUqZoMPJM93ypMsAdx6C8X2uoPe5TGOjM"
+    ],
+    "searchedFor": "HubSpot",
+    "searchType": "advertiser",
+    "advertiserUrl": "https://www.linkedin.com/company/68529",
+    "paidBy": "HubSpot, Inc.",
+    "startedAt": "2026-12-08",
+    "endedAt": "2026-12-08",
+    "totalImpressions": "< 1k",
+    "impressionsByCountry": {
+      "Germany": "100%"
+    },
+    "targeting": {
+      "Language": {
+        "included": [
+          "Deutsch"
+        ]
+      },
+      "Location": {
+        "included": [
+          "Deutschland"
+        ]
+      }
+    },
+    "targetingUsed": {
+      "Audience": {
+        "targeted": true,
+        "excluded": false
+      },
+      "Demographic": {
+        "targeted": false,
+        "excluded": false
+      },
+      "Company": {
+        "targeted": true,
+        "excluded": true
+      },
+      "Education": {
+        "targeted": false,
+        "excluded": false
+      },
+      "Job": {
+        "targeted": true,
+        "excluded": true
+      },
+      "Member Interests and Traits": {
+        "targeted": false,
+        "excluded": false
+      }
+    },
+    "scrapedAt": "2026-12-12T13:13:20.486Z"
+  }
+]

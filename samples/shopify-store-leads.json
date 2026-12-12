@@ -1,0 +1,65 @@
+[
+  {
+    "domain": "allbirds.com",
+    "url": "https://www.allbirds.com/",
+    "isShopify": true,
+    "name": "Allbirds",
+    "description": "The world’s most comfortable shoes, made with natural materials like merino wool, eucalyptus tree fiber, and sugar cane, Allbirds has created the comfiest shoes on the planet.",
+    "myshopifyDomain": "weareallbirds.myshopify.com",
+    "theme": "[DNAM Theme July 2026]",
+    "language": "en-US",
+    "city": "Beverly Hills",
+    "province": "California",
+    "country": "US",
+    "currency": "USD",
+    "productCount": 309,
+    "collectionCount": 1356,
+    "shipsToCountries": 30,
+    "shopPayInstallments": true,
+    "emails": [
+      "help@allbirds.com"
+    ],
+    "phones": [],
+    "socials": {
+      "instagram": "https://www.instagram.com/allbirds",
+      "facebook": "https://www.facebook.com/weareallbirds",
+      "tiktok": "https://www.tiktok.com/@weareallbirds",
+      "youtube": "https://www.youtube.com/channel/UCnGErLCau5qNJ0Xwe6uEyTw",
+      "pinterest": "http://pinterest.com/weareallbirds",
+      "x": "https://twitter.com/allbirds"
+    },
+    "priceMin": 12,
+    "priceMedian": 91,
+    "priceMax": 500,
+    "vendors": 1,
+    "topProductTypes": [
+      "Shoes",
+      "Socks",
+      "Apparel"
+    ],
+    "newestProductAt": "2026-12-04T10:30:26-08:00",
+    "oldestProductAt": "2026-06-11T12:31:53-07:00",
+    "tech": [
+      "Google Tag Manager",
+      "Attentive",
+      "Microsoft Clarity",
+      "Triple Whale"
+    ],
+    "techByCategory": {
+      "analytics": [
+        "Google Tag Manager",
+        "Microsoft Clarity",
+        "Triple Whale"
+      ],
+      "sms": [
+        "Attentive"
+      ]
+    },
+    "gaps": [
+      "Email marketing tool not found",
+      "Reviews app not found",
+      "Live chat not found"
+    ],
+    "checkedAt": "2026-12-12T13:08:41.457Z"
+  }
+]
