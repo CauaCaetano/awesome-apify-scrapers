@@ -10,7 +10,7 @@ All Actors are pay-per-result: you pay only for items you get, from about US$0.5
 | Actor | What you get | Sample |
 |---|---|---|
 | [Shopify Store Leads](https://apify.com/bluerose-data/shopify-store-leads) | Store name, location, currency, product and price ranges, emails, phones, socials, installed apps and tech stack | [shopify-store-leads.json](samples/shopify-store-leads.json) |
-| [Tiendanube & Nuvemshop Store Leads](https://apify.com/bluerose-data/tiendanube-leads) | Latin American stores: emails, phones, WhatsApp, Instagram, Meta Pixel and GA4 IDs, tools in use | [tiendanube-leads.json](samples/tiendanube-leads.json) |
+| Tiendanube & Nuvemshop Store Leads (in review, live soon) | Latin American stores: emails, phones, WhatsApp, Instagram, Meta Pixel and GA4 IDs, tools in use | [tiendanube-leads.json](samples/tiendanube-leads.json) |
 | [LinkedIn Ad Library](https://apify.com/bluerose-data/linkedin-ad-library) | Ads a company runs on LinkedIn: headline, creative text, format, images, who paid, targeting | [linkedin-ad-library.json](samples/linkedin-ad-library.json) |
 
 ## Jobs and hiring signals
@@ -18,8 +18,8 @@ All Actors are pay-per-result: you pay only for items you get, from about US$0.5
 | Actor | What you get | Sample |
 |---|---|---|
 | [New Jobs Feed](https://apify.com/bluerose-data/new-jobs-feed) | Fresh postings from Greenhouse, Lever and Ashby boards, with salary when published | [new-jobs-feed.json](samples/new-jobs-feed.json) |
-| [Remote Jobs Aggregator](https://apify.com/bluerose-data/remote-jobs-aggregator) | One deduplicated feed from 6 remote job boards | [remote-jobs-aggregator.json](samples/remote-jobs-aggregator.json) |
-| [Wellfound Jobs](https://apify.com/bluerose-data/wellfound-jobs) | Startup jobs with salary, company stage and size, recent funding, top investors, YC flag | [wellfound-jobs.json](samples/wellfound-jobs.json) |
+| Remote Jobs Aggregator (in review, live soon) | One deduplicated feed from 6 remote job boards | [remote-jobs-aggregator.json](samples/remote-jobs-aggregator.json) |
+| Wellfound Jobs (in review, live soon) | Startup jobs with salary, company stage and size, recent funding, top investors, YC flag | [wellfound-jobs.json](samples/wellfound-jobs.json) |
 
 ## App reviews
 
