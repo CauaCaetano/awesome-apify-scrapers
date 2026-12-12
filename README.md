@@ -37,6 +37,18 @@ Prefer a finished report to raw data?
 - [WCAG accessibility audit with a fix report](https://www.fiverr.com/endymion_ia/scan-your-website-for-wcag-accessibility-issues-and-send-a-fix-report): every issue on your pages, why it matters, and the code change that fixes it. See a real, anonymized [sample report (PDF)](samples/wcag-audit-sample.pdf) from a small HVAC business site.
 - [Shopify store audit with a PDF report](https://www.fiverr.com/endymion_ia/audit-your-shopify-store-speed-apps-and-product-pages-with-a-pdf-report): speed, apps and product pages. See a real, anonymized [sample report (PDF)](samples/shopify-audit-sample.pdf) from a small jewelry store.
 
+## Run any of them from code
+
+Each Actor works from the Apify API, so you can pull results straight into a script, a spreadsheet or n8n/Make/Zapier. One call runs the Actor and returns the items as JSON:
+
+```bash
+curl -X POST "https://api.apify.com/v2/acts/bluerose-data~google-play-reviews/run-sync-get-dataset-items?token=YOUR_APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{"apps": ["https://play.google.com/store/apps/details?id=com.duolingo"], "countries": ["us"], "maxReviewsPerApp": 50}'
+```
+
+Swap the Actor name (`shopify-store-leads`, `app-store-reviews`, `linkedin-ad-library`, `new-jobs-feed`) and the input. Each Actor page in the Store lists its input fields.
+
 ## Questions or a field you need?
 
 Open an issue here or on the Actor's page in the Apify Store. We usually reply within a day.
