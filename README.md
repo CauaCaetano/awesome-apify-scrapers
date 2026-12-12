@@ -36,6 +36,7 @@ Prefer a finished report to raw data?
 
 - [WCAG accessibility audit with a fix report](https://www.fiverr.com/endymion_ia/scan-your-website-for-wcag-accessibility-issues-and-send-a-fix-report): every issue on your pages, why it matters, and the code change that fixes it. See a real, anonymized [sample report (PDF)](samples/wcag-audit-sample.pdf) from a small HVAC business site.
 - [Shopify store audit with a PDF report](https://www.fiverr.com/endymion_ia/audit-your-shopify-store-speed-apps-and-product-pages-with-a-pdf-report): speed, apps and product pages. See a real, anonymized [sample report (PDF)](samples/shopify-audit-sample.pdf) from a small jewelry store.
+- [Custom scraping: a clean lead list in CSV within 24 hours](https://www.fiverr.com/endymion_ia/make-5-short-kinetic-text-videos-for-tiktok-reels-or-shorts): send the site or directory and the fields you need; you get a deduplicated CSV, built with the same Actors listed above. From $30 for 300 rows.
 
 ## Run any of them from code
 
