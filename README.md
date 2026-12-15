@@ -11,7 +11,7 @@ All Actors are pay-per-result: you pay only for items you get, from about US$0.5
 |---|---|---|
 | [Shopify Store Leads](https://apify.com/bluerose-data/shopify-store-leads) | Store name, location, currency, product and price ranges, emails, phones, socials, installed apps and tech stack | [shopify-store-leads.json](samples/shopify-store-leads.json) |
 | Tiendanube & Nuvemshop Store Leads (in review, live soon) | Latin American stores: emails, phones, WhatsApp, Instagram, Meta Pixel and GA4 IDs, tools in use | [tiendanube-leads.json](samples/tiendanube-leads.json) |
-| [LinkedIn Ad Library](https://apify.com/bluerose-data/linkedin-ad-library) | Ads a company runs on LinkedIn: headline, creative text, format, images, who paid, targeting | [linkedin-ad-library.json](samples/linkedin-ad-library.json) |
+| [LinkedIn Ad Library](https://apify.com/bluerose-data/linkedin-ad-library) | Ads a company runs on LinkedIn: headline, creative text, format, images, who paid, targeting | [linkedin-ad-library.json](samples/linkedin-ad-library.json), [competitor ads CSV](samples/linkedin-competitor-ads-sample.csv) |
 
 ## Jobs and hiring signals
 
